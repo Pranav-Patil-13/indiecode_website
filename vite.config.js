@@ -24,14 +24,14 @@ export default defineConfig(({ mode }) => {
               req.on('end', async () => {
                 try {
                   const body = JSON.parse(bodyStr || '{}')
-                  const { name, email, company, phone, message } = body
+                  const { name, email, company, phone, projectType, message } = body
                   if (!name || !email || !message) {
                     res.statusCode = 400
                     res.setHeader('Content-Type', 'application/json')
                     res.end(JSON.stringify({ error: 'Name, email, and message are required.' }))
                     return
                   }
-                  const data = await sendLeadEmail({ name, email, company, phone, message })
+                  const data = await sendLeadEmail({ name, email, company, phone, projectType, message })
                   res.statusCode = 200
                   res.setHeader('Content-Type', 'application/json')
                   res.end(JSON.stringify({ success: true, id: data.id }))

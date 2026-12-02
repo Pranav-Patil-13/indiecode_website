@@ -4,14 +4,11 @@ import './Hero.css';
 export default function Hero({ onOpenContact }) {
   return (
     <section id="hero" className="hero-section" aria-label="Hero Section">
-      {/* 3D Fluted Slat background layer */}
-      <div className="hero-bg" />
+      {/* Viewport 1: Perfectly Centered Hero Content */}
+      <div className="hero-viewport-screen">
+        {/* 64px 3D Fluted Ivory Slat Background */}
+        <div className="hero-bg" />
 
-      {/* Luminous centered radial spotlight for optimal typography contrast */}
-      <div className="hero-overlay" />
-
-      {/* Centered Minimal Architectural Hero Content */}
-      <div className="container hero-container">
         <div className="hero-content-center">
           {/* Display Headline */}
           <h1 className="hero-title">

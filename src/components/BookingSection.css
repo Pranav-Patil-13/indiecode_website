@@ -1,0 +1,62 @@
+/* ==========================================================================
+   Full-Width CTO Strategy Call Booking Section (Before Footer)
+   ========================================================================== */
+
+.booking-section {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  background-color: #FFFFFF;
+  border-top: 1px solid #E2E8F0;
+  padding: 5.5rem 0 5rem;
+}
+
+.booking-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.booking-header {
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+.booking-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.2vw, 2.85rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: normal;
+  font-style: normal;
+  color: #0F172A;
+  margin: 0;
+}
+
+.booking-embed-wrap {
+  width: 100%;
+  min-height: 560px;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #FFFFFF;
+}
+
+.booking-cal-embed {
+  width: 100%;
+  min-height: 560px;
+}
+
+@media (max-width: 640px) {
+  .booking-section {
+    padding: 4rem 0 3.5rem;
+  }
+
+  .booking-container {
+    padding: 0 1.25rem;
+  }
+
+  .booking-header {
+    margin-bottom: 1.75rem;
+  }
+}

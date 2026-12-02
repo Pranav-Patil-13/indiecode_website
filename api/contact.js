@@ -3,7 +3,7 @@
  * Works seamlessly with Vercel, Netlify, and custom Node servers.
  */
 
-export async function sendLeadEmail({ name, email, company, phone, message }) {
+export async function sendLeadEmail({ name, email, company, phone, projectType, message }) {
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey) {
     throw new Error('Missing RESEND_API_KEY environment variable.');
@@ -160,6 +160,10 @@ export async function sendLeadEmail({ name, email, company, phone, message }) {
                 <td class="label">Phone</td>
                 <td class="value">${phone ? `<a href="tel:${phone}">${phone}</a>` : '<span style="color: #A39B92;">Not provided</span>'}</td>
               </tr>
+              <tr>
+                <td class="label">Looking to Build</td>
+                <td class="value">${projectType ? projectType : '<span style="color: #A39B92;">Not specified</span>'}</td>
+              </tr>
             </table>
 
             <div class="message-box">
@@ -220,13 +224,13 @@ export default async function handler(req, res) {
 
   try {
     const body = typeof req.body === 'string' ? JSON.parse(req.body) : req.body;
-    const { name, email, company, phone, message } = body || {};
+    const { name, email, company, phone, projectType, message } = body || {};
 
     if (!name || !email || !message) {
       return res.status(400).json({ error: 'Please provide name, email, and message.' });
     }
 
-    const data = await sendLeadEmail({ name, email, company, phone, message });
+    const data = await sendLeadEmail({ name, email, company, phone, projectType, message });
     return res.status(200).json({ success: true, id: data.id });
   } catch (err) {
     console.error('Contact API Error:', err);

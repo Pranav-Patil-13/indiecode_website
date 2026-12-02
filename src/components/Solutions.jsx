@@ -1,129 +1,105 @@
 import React from 'react';
 import useScrollReveal from '../hooks/useScrollReveal';
-import { ArrowRight } from 'lucide-react';
+import {
+  LayoutDashboard,
+  Users,
+  ShoppingBag,
+  Workflow,
+  Layers,
+  ShieldCheck,
+  Plug,
+  Smartphone,
+  BarChart3
+} from 'lucide-react';
 import './Solutions.css';
 
 const solutionsData = [
   {
     id: 'internal-platforms',
     title: 'Internal Platforms',
-    image: '/assets/solutions/internal-platforms.jpg?v=4'
+    description: 'Operational dashboards, ERP tools, and company portals.',
+    icon: LayoutDashboard
   },
   {
     id: 'hr-workforce',
-    title: 'HR & Workforce Management',
-    image: '/assets/solutions/hr-workforce.jpg?v=4'
+    title: 'HR & Workforce',
+    description: 'Payroll pipelines, attendance sync, and self-service portals.',
+    icon: Users
   },
   {
     id: 'ecommerce',
-    title: 'E-commerce Solutions',
-    image: '/assets/solutions/ecommerce.jpg?v=4'
+    title: 'E-commerce',
+    description: 'Storefronts, checkout engines, and inventory sync.',
+    icon: ShoppingBag
   },
   {
     id: 'automation',
-    title: 'Business Automation',
-    image: '/assets/solutions/automation.jpg?v=4'
+    title: 'Automation',
+    description: 'Task pipelines, document processing, and triggers.',
+    icon: Workflow
   },
   {
     id: 'saas',
-    title: 'SaaS Products',
-    image: '/assets/solutions/saas.jpg?v=4'
+    title: 'SaaS Platforms',
+    description: 'Multitenant apps, billing, and scalable MVPs.',
+    icon: Layers
   },
   {
     id: 'client-portals',
     title: 'Client Portals',
-    image: '/assets/solutions/client-portals.jpg?v=4'
+    description: 'Branded workspaces, ticket tracking, and signoffs.',
+    icon: ShieldCheck
   },
   {
     id: 'api-integrations',
     title: 'API Integrations',
-    image: '/assets/solutions/api-integrations.jpg?v=4'
+    description: 'Webhooks, ERP/CRM bridges, and data sync.',
+    icon: Plug
   },
   {
     id: 'mobile-apps',
-    title: 'Mobile Applications',
-    image: '/assets/solutions/mobile-apps.jpg?v=4'
+    title: 'Mobile Apps',
+    description: 'Cross-platform iOS and Android applications.',
+    icon: Smartphone
   },
   {
     id: 'data-reporting',
     title: 'Data & Reporting',
-    image: '/assets/solutions/data-reporting.jpg?v=4'
+    description: 'Real-time metrics, scheduled reports, and dashboards.',
+    icon: BarChart3
   }
 ];
 
-export default function Solutions({ onOpenContact }) {
-  const [sectionRef, isRevealed] = useScrollReveal({ threshold: 0.15 });
+export default function Solutions() {
+  const [sectionRef, isRevealed] = useScrollReveal({ threshold: 0.1 });
 
   return (
-    <section 
-      id="solutions" 
-      ref={sectionRef} 
-      className={`solutions-section ${isRevealed ? 'is-revealed' : ''}`} 
+    <section
+      id="solutions"
+      ref={sectionRef}
+      className={`solutions-section ${isRevealed ? 'is-revealed' : ''}`}
       aria-label="Solutions Section"
     >
-      {/* Background architectural image layer */}
-      <div className="solutions-bg" />
+      <div className="solutions-container">
+        <header className="solutions-header">
+          <h2 className="solutions-title reveal-mask">What we can help with.</h2>
+        </header>
 
-      {/* Subtle overlay for visual harmony with palette */}
-      <div className="solutions-overlay" />
-
-      {/* Solutions Container */}
-      <div className="container solutions-container">
-        {/* Header Block */}
-        <div className="solutions-header reveal-init">
-          <span className="solutions-eyebrow">SOLUTIONS</span>
-          <h2 className="solutions-title">
-            For every need.
-          </h2>
-        </div>
-
-        {/* 3x3 Solutions Card Grid */}
         <div className="solutions-grid" role="list">
-          {solutionsData.map((item, index) => {
+          {solutionsData.map((item, idx) => {
+            const Icon = item.icon;
             return (
-              <div 
-                key={item.id} 
-                className="solution-card reveal-init" 
-                style={{ 
-                  transitionDelay: `${0.04 * index}s`, 
-                  animationDelay: `${0.04 * index}s` 
-                }}
+              <div
+                key={item.id}
+                className="solution-grid-item"
+                style={{ '--i': idx }}
                 role="listitem"
-                onClick={onOpenContact}
-                tabIndex={0}
-                onKeyDown={(e) => { if (e.key === 'Enter') onOpenContact(); }}
               >
-                {/* Left Side: Portrait Image Vignette */}
-                <div className="solution-portrait-wrap">
-                  <img 
-                    src={item.image} 
-                    alt={item.title} 
-                    className="solution-portrait-img" 
-                    loading="lazy" 
-                  />
-                  <div className="solution-portrait-overlay" />
+                <div className="solution-grid-icon" aria-hidden="true">
+                  <Icon size={36} strokeWidth={1.4} />
                 </div>
-
-                {/* Right Side: Meta, Title & Action */}
-                <div className="solution-card-content">
-                  <div className="solution-card-meta">
-                    <span className="solution-card-num">{String(index + 1).padStart(2, '0')}</span>
-                  </div>
-
-                  <h3 className="solution-card-title">{item.title}</h3>
-
-                  <div className="solution-card-action">
-                    <span className="solution-explore-label">Explore</span>
-                    <button
-                      type="button"
-                      className="solution-arrow-btn"
-                      aria-label={`Explore ${item.title}`}
-                      tabIndex={-1}
-                    >
-                      <ArrowRight size={14} strokeWidth={2} />
-                    </button>
-                  </div>
-                </div>
+                <h3 className="solution-grid-title">{item.title}</h3>
+                <p className="solution-grid-desc">{item.description}</p>
               </div>
             );
           })}

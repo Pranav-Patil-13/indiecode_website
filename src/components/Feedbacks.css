@@ -1,0 +1,213 @@
+/* ==========================================================================
+   Open Feedbacks, Thoughts & Questions Section (Before Footer)
+   Single-column editorial wall with live composer and natural thread
+   ========================================================================== */
+
+.feedbacks-section {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  background-color: #FFFFFF;
+  border-top: 1px solid #E2E8F0;
+  padding: 5.5rem 0 6rem;
+}
+
+.feedbacks-container {
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.feedbacks-header {
+  margin-bottom: 2.25rem;
+}
+
+.feedbacks-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.2vw, 2.75rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: normal;
+  font-style: normal;
+  color: #0F172A;
+  margin: 0 0 0.5rem;
+}
+
+.feedbacks-subtitle {
+  font-family: var(--font-primary);
+  font-size: 0.98rem;
+  color: #64748B;
+  margin: 0;
+}
+
+/* ==========================================================================
+   Inline Composer
+   ========================================================================== */
+.feedback-composer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: 1.25rem 1.35rem;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  background-color: #F8FAFC;
+  margin-bottom: 2.5rem;
+}
+
+.feedback-composer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.feedback-input-name,
+.feedback-input-msg {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #CBD5E1;
+  border-radius: 0;
+  padding: 0.5rem 0;
+  font-family: var(--font-primary);
+  font-size: 0.94rem;
+  color: #0F172A;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.feedback-input-msg {
+  resize: vertical;
+  min-height: 54px;
+  line-height: 1.5;
+}
+
+.feedback-input-name::placeholder,
+.feedback-input-msg::placeholder {
+  color: rgba(15, 23, 42, 0.36);
+}
+
+.feedback-input-name:focus,
+.feedback-input-msg:focus {
+  border-bottom-color: #1D4ED8;
+}
+
+.feedback-post-btn {
+  flex-shrink: 0;
+  height: 36px;
+  padding: 0 1.2rem;
+  border-radius: 6px;
+  border: none;
+  background-color: #1D4ED8;
+  color: #FFFFFF;
+  font-family: var(--font-primary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.feedback-post-btn:hover {
+  background-color: #0F172A;
+}
+
+.feedback-error {
+  font-family: var(--font-primary);
+  font-size: 0.82rem;
+  color: #B91C1C;
+  margin: 0;
+}
+
+/* ==========================================================================
+   Open Thread Entries (No Cards)
+   ========================================================================== */
+.feedback-thread {
+  display: flex;
+  flex-direction: column;
+}
+
+.feedback-entry {
+  padding: 1.5rem 0;
+  border-top: 1px solid #E2E8F0;
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1) calc(0.08s + (var(--i, 0) * 0.06s)),
+              transform 0.6s cubic-bezier(0.16, 1, 0.3, 1) calc(0.08s + (var(--i, 0) * 0.06s));
+}
+
+.feedbacks-section.is-revealed .feedback-entry {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.feedback-entry:last-child {
+  border-bottom: 1px solid #E2E8F0;
+}
+
+.feedback-entry-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.45rem;
+}
+
+.feedback-entry-author {
+  font-family: var(--font-display);
+  font-size: 1.02rem;
+  font-weight: 500;
+  color: #0F172A;
+}
+
+.feedback-entry-dot,
+.feedback-entry-date {
+  font-family: var(--font-primary);
+  font-size: 0.8rem;
+  color: #94A3B8;
+}
+
+.feedback-entry-text {
+  font-family: var(--font-primary);
+  font-size: 0.96rem;
+  font-weight: 400;
+  line-height: 1.62;
+  color: #334155;
+  margin: 0;
+}
+
+.feedback-reply {
+  margin-top: 0.85rem;
+  padding-left: 1rem;
+  border-left: 2px solid #1D4ED8;
+}
+
+.feedback-reply-author {
+  display: block;
+  font-family: var(--font-primary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #1D4ED8;
+  margin-bottom: 0.2rem;
+}
+
+.feedback-reply-text {
+  font-family: var(--font-primary);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: #475569;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .feedbacks-section {
+    padding: 4rem 0 4.5rem;
+  }
+
+  .feedbacks-container {
+    padding: 0 1.25rem;
+  }
+
+  .feedback-composer {
+    padding: 1rem 1.1rem;
+  }
+}

@@ -12,19 +12,15 @@ export default function Hero({ onOpenContact }) {
         <div className="hero-content-center">
           {/* Display Headline */}
           <h1 className="hero-title">
-            <span className="hero-title-line">We build production software</span>
+            <span className="hero-title-line">Your technology team.</span>
             <span className="hero-title-highlight">
-              and ship in{' '}
-              <span className="hero-strike" aria-label="not months">
-                months
-              </span>{' '}
-              weeks.
+              Without hiring one.
             </span>
           </h1>
 
           {/* Value Proposition Description */}
           <p className="hero-description">
-            We architect and build high-performance web apps, enterprise software, and scalable digital products tailored to your business goals.
+            A remote technology partnership bringing together engineering, automation, AI, cloud infrastructure, and strategic technology leadership as your external technology department.
           </p>
 
           {/* Dual Action CTAs */}
@@ -32,14 +28,14 @@ export default function Hero({ onOpenContact }) {
             <button 
               type="button" 
               className="hero-btn-primary" 
-              onClick={onOpenContact}
-              aria-label="Start a Project"
+              onClick={() => onOpenContact('Technical Assessment')}
+              aria-label="Book a Tech Assessment"
             >
-              <span>Start a Project</span>
+              <span>Book a Tech Assessment</span>
               <span className="hero-btn-arrow">→</span>
             </button>
             <a href="#solutions" className="hero-btn-secondary">
-              Explore Solutions
+              Explore Capabilities
             </a>
           </div>
         </div>

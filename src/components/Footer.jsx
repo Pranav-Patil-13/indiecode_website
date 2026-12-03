@@ -37,19 +37,19 @@ const LEGAL_DOCS = {
   },
   terms: {
     title: 'Terms & Conditions',
-    subtitle: 'Standard commercial and engineering agreements governing engagements with indiecode.',
+    subtitle: 'Standard commercial terms governing Technology Partnerships and Statements of Work with indiecode.',
     sections: [
       {
-        heading: '1. Engagement Scope',
-        content: 'All custom software development, UI/UX design, and cloud architecture engagements are executed under mutually agreed Statements of Work (SOW) specifying deliverables, sprint milestones, and acceptance criteria.'
+        heading: '1. Engagement Model & Active Request Queue',
+        content: 'Ongoing Remote Technology Partnerships (including 30-day introductory trials and 12-month retainers) operate remotely across software, automation, and cloud systems via a prioritized active request queue—one active build or automation task at a time—alongside ongoing maintenance and support. Physical office IT, laptop, printer, and Wi-Fi repair, as well as major standalone builds (custom ERPs, mobile apps), are excluded from standard coverage.'
       },
       {
-        heading: '2. Intellectual Property Ownership',
-        content: 'Upon full settlement of agreed invoice milestones, all custom source code, repositories, design assets, and database schemas created for the engagement are assigned 100% to the client with unrestricted ownership.'
+        heading: '2. Product Ecosystem & Third-Party Expenses',
+        content: 'Active partners receive standard access to eligible IndieCode products (HRMS, CRM, and upcoming tools) subject to tier seat and usage caps. Cloud hosting, domains, external APIs, and third-party SaaS subscriptions are billed directly to the client.'
       },
       {
-        heading: '3. Warranty & Quality Assurance',
-        content: 'We offer a 30-day post-delivery bug-fixing warranty on custom deliverables to resolve unforeseen defects or deviations from approved acceptance criteria without added cost.'
+        heading: '3. Intellectual Property Ownership',
+        content: 'Upon full settlement of agreed fees, all custom source code, integrations, and bespoke assets created expressly for the client are assigned 100% to the client, while IndieCode retains ownership of its proprietary SaaS products and reusable frameworks.'
       },
       {
         heading: '4. Governing Law & Jurisdiction',
@@ -114,8 +114,8 @@ export default function Footer({ onNavigate }) {
           {/* Left: About Statement, Leadership & Socials */}
           <div className="footer-brand-col">
             <h2 className="footer-headline reveal-mask">
-              Built by engineers who care about the <span className="footer-highlight">details</span> —
-              <span className="footer-headline-sub"> from first wireframe to live launch.</span>
+              Your external technology department —
+              <span className="footer-headline-sub"> built for reliability, automation, and long-term scale.</span>
             </h2>
 
             <div className="footer-founders-row reveal-init reveal-delay-1" aria-label="indiecode leadership">
@@ -123,14 +123,14 @@ export default function Footer({ onNavigate }) {
                 <div className="footer-founder-avatar-wrap">
                   <img
                     src="/assets/founder.png"
-                    alt="Pranav Patil - Founder"
+                    alt="Pranav Patil - Founder &amp; CTO"
                     className="footer-founder-avatar"
                     loading="lazy"
                   />
                 </div>
                 <div className="footer-founder-meta">
                   <span className="footer-founder-name">Pranav Patil</span>
-                  <span className="footer-founder-role">Founder</span>
+                  <span className="footer-founder-role">Founder &amp; CTO</span>
                 </div>
               </div>
 

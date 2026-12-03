@@ -1,0 +1,190 @@
+/* ==========================================================================
+   IndieCode Product Ecosystem Section (Phase 2: Included Software Suite)
+   ========================================================================== */
+
+.ecosystem-section {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  background-color: #FFFFFF;
+  border-top: 1px solid #E2E8F0;
+  padding: 5.5rem 0;
+}
+
+.ecosystem-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.ecosystem-header {
+  margin-bottom: 3rem;
+}
+
+.ecosystem-eyebrow {
+  display: inline-block;
+  font-family: var(--font-primary);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #1D4ED8;
+  margin-bottom: 0.85rem;
+}
+
+.ecosystem-title {
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 3.2vw, 2.85rem);
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: normal;
+  color: #0F172A;
+  margin: 0 0 1rem;
+}
+
+.ecosystem-subtitle {
+  font-family: var(--font-primary);
+  font-size: 1.04rem;
+  line-height: 1.72;
+  color: #475569;
+  margin: 0;
+}
+
+/* 4-Column Architectural Card Row */
+.ecosystem-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.ecosystem-card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.75rem 1.65rem;
+  background-color: #FAF8F4;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+  transition-delay: calc(var(--i, 0) * 0.05s);
+}
+
+.ecosystem-card.is-live {
+  background-color: #FFFFFF;
+}
+
+.ecosystem-card.is-upcoming {
+  border-style: dashed;
+  border-color: #CBD5E1;
+}
+
+.ecosystem-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.35rem;
+}
+
+.ecosystem-icon-wrap {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  color: #0F172A;
+}
+
+.ecosystem-card.is-live .ecosystem-icon-wrap {
+  color: #1D4ED8;
+  background-color: rgba(29, 78, 216, 0.05);
+  border-color: rgba(29, 78, 216, 0.16);
+}
+
+.ecosystem-status {
+  font-family: var(--font-primary);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.ecosystem-status--live {
+  color: #1D4ED8;
+}
+
+.ecosystem-status--upcoming {
+  color: #64748B;
+}
+
+.ecosystem-card-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.25;
+  color: #0F172A;
+  margin: 0 0 0.7rem;
+}
+
+.ecosystem-card-arrow {
+  flex-shrink: 0;
+  color: #1D4ED8;
+}
+
+.ecosystem-card-desc {
+  font-family: var(--font-primary);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: #475569;
+  margin: 0;
+}
+
+/* Fair-Use Boundary Note */
+.ecosystem-boundary-bar {
+  margin-top: 2rem;
+  padding: 1.1rem 1.4rem;
+  background-color: #FAF8F4;
+  border-left: 2px solid #1D4ED8;
+  border-radius: 0 8px 8px 0;
+}
+
+.ecosystem-boundary-text {
+  font-family: var(--font-primary);
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: #475569;
+  margin: 0;
+}
+
+.ecosystem-boundary-text strong {
+  color: #0F172A;
+  font-weight: 600;
+}
+
+@media (max-width: 1080px) {
+  .ecosystem-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .ecosystem-section {
+    padding: 4rem 0;
+  }
+
+  .ecosystem-container {
+    padding: 0 1.25rem;
+  }
+
+  .ecosystem-grid {
+    grid-template-columns: 1fr;
+  }
+}

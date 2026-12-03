@@ -43,25 +43,26 @@ export default function Terms({ onNavigate }) {
         <div className="minimal-legal-body">
           {/* Section 1 */}
           <section className="minimal-legal-section">
-            <h2 className="minimal-section-title">1. Preamble & Binding Master Services Framework</h2>
+            <h2 className="minimal-section-title">1. Preamble &amp; Binding Partnership / Master Services Framework</h2>
             <p className="minimal-legal-text">
-              These Master Services Terms and Commercial Operating Conditions (&quot;Terms&quot;, &quot;Agreement&quot;, or &quot;Master Framework&quot;) constitute a legally enforceable, binding covenant entered into by and between <strong>indiecode Software Solutions Private Entities, Subsidiaries, and Affiliates</strong> (&quot;indiecode&quot;, &quot;Agency&quot;, &quot;We&quot;, &quot;Us&quot;, or &quot;Service Provider&quot;) and the commercial entity, corporation, enterprise partnership, startup, venture fund, or natural person (&quot;Client&quot;, &quot;Customer&quot;, &quot;You&quot;, or &quot;Contracting Entity&quot;) commissioning, subscribing to, or utilizing custom digital engineering, software architecture, UI/UX design, cloud infrastructure, AI automation, or advisory services.
+              These Master Partnership &amp; Services Terms (&quot;Terms&quot;, &quot;Agreement&quot;, or &quot;Master Framework&quot;) constitute a legally enforceable covenant entered into by and between <strong>indiecode technologies (indiecode Software Solutions)</strong> (&quot;indiecode&quot;, &quot;Technology Partner&quot;, &quot;We&quot;, &quot;Us&quot;, or &quot;Service Provider&quot;) and the commercial entity, partnership, startup, or organization (&quot;Client&quot;, &quot;Partner&quot;, &quot;You&quot;, or &quot;Contracting Entity&quot;) engaging our external technology department, software ecosystem, engineering, automation, cloud, or advisory services.
             </p>
             <p className="minimal-legal-text">
-              By countersigning an official Statement of Work (&quot;SOW&quot;), issuing an approved Purchase Order (&quot;PO&quot;), authorizing sprint kickoffs, remitting advance milestone retainers, or receiving digital deliverables from our engineers, the Client unconditionally affirms that it possesses full corporate authority and legal standing to bind itself to every term, stipulation, obligation, limitation, indemnity, and dispute resolution protocol contained herein.
+              By executing a 30-Day Technology Trial confirmation, a 12-Month Technology Partnership Agreement, an official Statement of Work (&quot;SOW&quot;), or remitting onboarding/retainer fees, the Client unconditionally affirms full corporate authority to bind itself to every term, queue rule, usage cap, IP condition, and limitation contained herein.
             </p>
           </section>
 
           {/* Section 2 */}
           <section className="minimal-legal-section">
-            <h2 className="minimal-section-title">2. Formulation of Statements of Work (SOW) & Agile Sprint Architecture</h2>
+            <h2 className="minimal-section-title">2. Partnership Model, 30-Day Trial, Active Request Queue &amp; Standalone SOWs</h2>
             <p className="minimal-legal-text">
-              Every distinct engineering engagement shall be memorialized in one or more sequentially numbered Statements of Work (&quot;SOW&quot;) or sprint work packages executed by authorized representatives of both parties. Each SOW shall incorporate these Master Terms by explicit reference:
+              Engagements with indiecode are governed transparently under either an ongoing Technology Partnership or a separately quoted Statement of Work:
             </p>
             <ul className="minimal-legal-list">
-              <li><strong>Technical Architecture & Deliverable Specifications:</strong> Explicit definition of target software platforms, programmatic runtime environments (e.g. Node.js, Python, Go, React, iOS, Android), database engines, third-party API dependencies, and structural acceptance criteria.</li>
-              <li><strong>Sprint Decomposition & Timeline Milestones:</strong> Division of the project scope into iterative Agile sprints (nominally 1 to 2 weeks per sprint cycle), containing predetermined milestone review checkpoints and deployable build targets.</li>
-              <li><strong>Assumption Boundaries & Dependency Matrix:</strong> Documented prerequisites regarding third-party software licensing, external API availability, data migration integrity, and client infrastructure provisioning.</li>
+              <li><strong>30-Day Technology Trial (Introductory Engagement):</strong> The ₹10,000 30-Day Trial is a working evaluation sprint (technical audit, 1–2 targeted fixes or automations, trial access to IndieCode HRMS/CRM, and a 12-month roadmap). It does not constitute a standalone full-scale website build or perpetual SaaS license. If Client transitions into a 12-Month Technology Partnership within the agreed evaluation window, 100% of the paid trial fee is credited toward Year 1.</li>
+              <li><strong>Active Request Queue (Fair-Use Concurrency):</strong> Ongoing annual partnerships do not bill by developer hours. Partners maintain an unlimited prioritized backlog, and indiecode executes <strong>one (1) active build, internal tool, or automation request at a time</strong> alongside ongoing maintenance, bug fixes, and support under defined SLA targets.</li>
+              <li><strong>Included Scope vs. Separate Quotations:</strong> Covered partnership scope includes maintenance, bug fixes, API/ERP/CRM integrations, workflow and AI automation, cloud management, technical/CTO consulting, and small internal utilities or landing pages via the active queue. Major standalone builds (such as complete custom ERPs from scratch, brand-new native/cross-platform mobile applications, franchise-scale platforms, or major legacy migrations) and optional daily social media content management require separate written quotations and SOWs.</li>
+              <li><strong>Remote Digital Scope Only (No On-Site Hardware or Office IT Repair):</strong> All Remote Technology Partnerships and support SLAs are delivered remotely across software, websites, cloud infrastructure, APIs, automations, and digital systems. Partnerships exclude on-site physical IT dispatch, laptop/desktop repair, printer servicing, office Wi-Fi/LAN cabling, CCTV maintenance, or physical hardware procurement.</li>
             </ul>
           </section>
 
@@ -79,14 +80,14 @@ export default function Terms({ onNavigate }) {
 
           {/* Section 4 */}
           <section className="minimal-legal-section">
-            <h2 className="minimal-section-title">4. Complete Intellectual Property Assignment & Transfer Conditions</h2>
+            <h2 className="minimal-section-title">4. Intellectual Property Transfer &amp; IndieCode Product Ecosystem License</h2>
             <p className="minimal-legal-text">
-              We operate under an absolute, client-first intellectual property transfer doctrine governed by strict financial milestone completion:
+              We separate bespoke software built exclusively for your business from IndieCode&apos;s own SaaS software suite:
             </p>
             <ul className="minimal-legal-list">
-              <li><strong>Condition Precedent (Financial Settlement):</strong> Conditioned strictly upon full, final, and irreversible receipt of all invoiced fees, milestone settlements, reimbursable expenses, and applicable taxes due under the corresponding SOW, indiecode irrevocably assigns, transfers, and conveys to Client 100% of all global right, title, and interest in and to the custom software code, compiled binaries, database schemas, API contracts, UI/UX visual Figma files, graphics, and architectural documentation created expressly for Client (&quot;Work Product&quot;).</li>
-              <li><strong>Pre-Existing Developer Frameworks & Reusable Libraries:</strong> indiecode retains sole ownership of its proprietary pre-existing software tools, boilerplate utility packages, design system foundational tokens, algorithmic libraries, and internal scripts created prior to or independently of the engagement (&quot;Background IP&quot;). indiecode grants to Client a perpetual, irrevocable, worldwide, royalty-free, non-exclusive license to use, execute, modify, compile, and distribute any Background IP embedded within the Work Product solely as an integral component of the deliverable.</li>
-              <li><strong>Open-Source Compliance:</strong> Custom software delivered by indiecode may incorporate standard third-party open-source software (OSS) licensed under permissive regimes (such as MIT, Apache 2.0, BSD-2/3-Clause, ISC). Client acknowledges that OSS components remain subject to their respective upstream licenses.</li>
+              <li><strong>Client Custom Work Product (100% Assignment):</strong> Conditioned strictly upon full settlement of all invoiced partnership fees, milestone settlements, and reimbursable expenses, indiecode irrevocably assigns and transfers to Client 100% of all right, title, and interest in custom code, database schemas, integrations, and assets created expressly for Client (&quot;Work Product&quot;).</li>
+              <li><strong>IndieCode Product Ecosystem (HRMS, CRM &amp; Upcoming SaaS):</strong> Active annual partners receive a non-exclusive, non-transferable license to use eligible IndieCode in-house software products without separate standard subscription fees, subject to the active seat, storage, and fair-use limits stated in the Partnership Agreement. Proprietary SaaS code remains the exclusive intellectual property of indiecode; if a partnership terminates or expires, continued product access requires an active standalone SaaS subscription or data export within thirty (30) days.</li>
+              <li><strong>Pre-Existing Frameworks &amp; Open-Source Compliance:</strong> indiecode retains ownership of pre-existing utility packages, boilerplate frameworks, and architectural templates (&quot;Background IP&quot;), granting Client a perpetual license to any Background IP embedded in Client&apos;s Work Product. Standard open-source software (MIT, Apache 2.0, BSD, ISC) remains governed by its upstream license.</li>
             </ul>
           </section>
 
@@ -105,15 +106,15 @@ export default function Terms({ onNavigate }) {
 
           {/* Section 6 */}
           <section className="minimal-legal-section">
-            <h2 className="minimal-section-title">6. Financial Consideration, Invoicing Cadence, Retainers & Late Settlements</h2>
+            <h2 className="minimal-section-title">6. Partnership Fees, Third-Party Expenses, Invoicing &amp; Late Settlements</h2>
             <p className="minimal-legal-text">
-              All commercial engagements are governed by rigid payment schedules:
+              All partnership retainers, trials, and standalone SOW engagements follow clear billing boundaries:
             </p>
             <ul className="minimal-legal-list">
-              <li><strong>Milestone Billing Schedules:</strong> Unless specified otherwise in an SOW, projects are billed on structured milestone allocations (e.g., 30% advance initial mobilization fee, 40% intermediate beta/UAT milestone, 30% production deployment and Git repository handover).</li>
-              <li><strong>Net Invoicing Terms:</strong> Invoices are payable in full within fourteen (14) calendar days of electronic transmission via standard international bank wire transfer, Automated Clearing House (ACH), or authorized merchant gateway.</li>
-              <li><strong>Late Payment Penalties & Work Stoppage:</strong> Any invoice undisputed in good faith that remains outstanding beyond its due date shall accrue late interest at the rate of one and one-half percent (1.5%) per month (18% per annum) or the maximum legal rate permissible by law, whichever is lower. indiecode reserves the unilateral right to suspend sprint work, revoke access to staging servers, and withhold final Git repository transfers during any period of payment delinquency exceeding seven (7) business days.</li>
-              <li><strong>Taxes:</strong> All quoted fees are exclusive of applicable Indian Goods and Services Tax (GST), value-added taxes (VAT), withholding levies, cross-border remittance fees, or international wire transaction surcharges, which shall be borne solely by Client.</li>
+              <li><strong>Partnership Billing &amp; Standalone Milestones:</strong> Annual Technology Partnerships are billed according to the agreed annual, quarterly, or scheduled installment plan (with paid 30-Day Trial fees credited upon Year 1 confirmation). Separate SOW builds follow milestone allocations (e.g., 30% kickoff, 40% beta/UAT, 30% production handover).</li>
+              <li><strong>Third-Party Infrastructure &amp; Software Expenses Excluded:</strong> Cloud hosting and server bills (AWS, GCP, Azure, Vercel), domain registrations, SSL renewals, third-party SaaS subscriptions, paid external API usage, paid stock assets, and advertising budgets are never included in partnership fees and shall be paid directly by Client or reimbursed at actuals.</li>
+              <li><strong>Net Invoicing &amp; Suspension Rights:</strong> Invoices are payable within fourteen (14) calendar days. Undisputed overdue balances accrue late interest at 1.5% per month (or the maximum legal rate), and indiecode reserves the right to pause active queue execution, suspend partner SaaS workspaces, and withhold final code transfers after seven (7) business days of delinquency.</li>
+              <li><strong>Taxes:</strong> All quoted fees are exclusive of applicable Indian GST, VAT, withholding taxes, and wire transfer charges, which shall be borne by Client.</li>
             </ul>
           </section>
 

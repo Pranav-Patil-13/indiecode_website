@@ -34,6 +34,15 @@
   margin: 0;
 }
 
+.booking-subtitle {
+  font-family: var(--font-primary);
+  font-size: 1.02rem;
+  line-height: 1.65;
+  color: #475569;
+  max-width: 660px;
+  margin: 0.9rem auto 0;
+}
+
 .booking-embed-wrap {
   width: 100%;
   min-height: 560px;

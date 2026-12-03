@@ -6,6 +6,10 @@ import Solutions from './components/Solutions';
 import Industries from './components/Industries';
 import Process from './components/Process';
 import About from './components/About';
+import PartnershipModel from './components/PartnershipModel';
+import ProductEcosystem from './components/ProductEcosystem';
+import ScopeMatrix from './components/ScopeMatrix';
+import PartnerFAQ from './components/PartnerFAQ';
 import OurWork from './components/OurWork';
 import BookingSection from './components/BookingSection';
 import Feedbacks from './components/Feedbacks';
@@ -20,6 +24,7 @@ export default function App() {
   const [currentPath, setCurrentPath] = useState(() => {
     return window.location.pathname.toLowerCase();
   });
+  const [inquiryIntent, setInquiryIntent] = useState({ type: '', nonce: 0 });
 
   useEffect(() => {
     const handleLocationChange = () => {
@@ -38,7 +43,10 @@ export default function App() {
     }
   };
 
-  const handleOpenContact = () => {
+  const handleOpenContact = (selectedType = '') => {
+    if (typeof selectedType === 'string' && selectedType) {
+      setInquiryIntent({ type: selectedType, nonce: Date.now() });
+    }
     const scrollToForm = () => {
       const el = document.getElementById('contact');
       if (el) el.scrollIntoView({ behavior: 'smooth' });
@@ -130,9 +138,13 @@ export default function App() {
             <Process />
           </div>
           <aside className="mid-split-aside">
-            <About />
+            <About inquiryIntent={inquiryIntent} />
           </aside>
         </div>
+        <PartnershipModel onOpenContact={handleOpenContact} />
+        <ProductEcosystem />
+        <ScopeMatrix />
+        <PartnerFAQ onOpenContact={handleOpenContact} />
         <OurWork onNavigate={navigate} />
         <BookingSection />
         <Feedbacks />

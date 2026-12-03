@@ -3,13 +3,13 @@
   <channel>
     <title>indiecode Engineering &amp; Strategy Blog</title>
     <link>https://indiecode.in/blog</link>
-    <description>In-depth technical guides, software architecture insights, UI/UX engineering principles, and enterprise modernization case studies by indiecode Software Solutions.</description>
+    <description>In-depth technical guides, systems architecture, business automation, and technology strategy playbooks by indiecode technologies.</description>
     <language>en-us</language>
     <lastBuildDate>Wed, 30 Sep 2026 12:00:00 +0000</lastBuildDate>
     <atom:link href="https://indiecode.in/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://indiecode.in/logo.png</url>
-      <title>indiecode Software Solutions</title>
+      <title>indiecode technologies</title>
       <link>https://indiecode.in/</link>
     </image>
 

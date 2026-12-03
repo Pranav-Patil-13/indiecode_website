@@ -28,3 +28,8 @@ dist-ssr
 .env.production
 .env.local
 .env.*.local
+
+# Internal strategy notes & chat transcripts
+INTERNAL_PLAYBOOK.md
+PARTNERSHIP_STRATEGY.md
+chat.md

@@ -742,16 +742,16 @@ export default function BlogPost({ slug, onOpenContact, onNavigate }) {
           {/* Article Consultation CTA */}
           <footer className="blog-article-footer">
             <div className="blog-cta-box">
-              <h3 className="blog-cta-title">Building custom software for your business?</h3>
+              <h3 className="blog-cta-title">Looking for an external technology partner?</h3>
               <p className="blog-cta-desc">
-                We help founders, product leaders, and enterprises engineer custom platforms, AI automations, and scalable cloud systems.
+                We help founders and growing businesses with software engineering, automation, AI integration, cloud infrastructure, and CTO guidance.
               </p>
               <button 
                 type="button" 
                 className="blog-cta-btn"
                 onClick={onOpenContact}
               >
-                <span>Discuss Your Project</span>
+                <span>Book a Tech Assessment</span>
                 <ArrowUpRight size={15} />
               </button>
             </div>
@@ -805,7 +805,7 @@ export default function BlogPost({ slug, onOpenContact, onNavigate }) {
               <span className="blog-newsletter-eyebrow">ENGINEERING DIGEST</span>
               <h3 className="blog-newsletter-title">Receive our software blueprints &amp; architecture playbooks</h3>
               <p className="blog-newsletter-desc">
-                Bi-weekly deep dives into custom software engineering, scalable cloud infrastructure, and AI automation. No spam, ever.
+                Bi-weekly deep dives into engineering, business automation, scalable cloud infrastructure, and practical AI. No spam, ever.
               </p>
             </div>
             <form onSubmit={handleNewsletterSubmit} className="blog-newsletter-form">

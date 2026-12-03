@@ -8,7 +8,7 @@ export default function ContactModal({ isOpen, onClose }) {
     company: '',
     email: '',
     phone: '',
-    projectType: 'Web & Mobile Apps',
+    projectType: 'Technology Partnership',
     message: '',
   });
   const [isSubmitted, setIsSubmitted] = useState(false);
@@ -46,7 +46,7 @@ export default function ContactModal({ isOpen, onClose }) {
     if (isSubmitting) return;
 
     if (!formData.name.trim() || !formData.email.trim() || !formData.message.trim()) {
-      setErrorMessage('Please fill in your name, email, and project message.');
+      setErrorMessage('Please fill in your name, email, and a brief note.');
       return;
     }
 
@@ -72,7 +72,7 @@ export default function ContactModal({ isOpen, onClose }) {
         company: '',
         email: '',
         phone: '',
-        projectType: 'Web & Mobile Apps',
+        projectType: 'Technology Partnership',
         message: '',
       });
 
@@ -102,7 +102,7 @@ export default function ContactModal({ isOpen, onClose }) {
             <span className="modal-eyebrow">GET IN TOUCH</span>
             <h2 className="modal-title">Start a conversation.</h2>
             <p className="modal-subtitle">
-              Tell us about your project and we'll get back to you within 24 hours.
+              Tell us about your business and technology needs—we&apos;ll get back to you within 24 hours.
             </p>
           </div>
 
@@ -179,7 +179,7 @@ export default function ContactModal({ isOpen, onClose }) {
               </div>
 
               <div className="modal-input-field">
-                <label htmlFor="modal-type">What are you looking to build?</label>
+                <label htmlFor="modal-type">What kind of support are you looking for?</label>
                 <select
                   id="modal-type"
                   name="projectType"
@@ -187,20 +187,21 @@ export default function ContactModal({ isOpen, onClose }) {
                   onChange={handleChange}
                   className="modal-select"
                 >
-                  <option value="Web & Mobile Apps">Custom Web or Mobile Application</option>
-                  <option value="Internal Operations Platform">Internal Operations Platform / Portal</option>
-                  <option value="Enterprise SaaS">Enterprise SaaS Product</option>
-                  <option value="Workflow Automation">Workflow Automation & Integrations</option>
-                  <option value="Other Custom Solution">Other Custom Solution</option>
+                  <option value="30-Day Technology Trial">30-Day Technology Trial (₹10,000)</option>
+                  <option value="Technology Partnership">Ongoing Technology Partnership (12 Months)</option>
+                  <option value="Technical Assessment">Technical Assessment &amp; Roadmap</option>
+                  <option value="Software & Internal Platforms">Custom Software &amp; Internal Platforms</option>
+                  <option value="Business Automation & AI">Business Automation &amp; AI Integration</option>
+                  <option value="Cloud, Support & Consulting">Cloud, Security &amp; Technical Support</option>
                 </select>
               </div>
 
               <div className="modal-input-field">
-                <label htmlFor="modal-message">Tell us about your project *</label>
+                <label htmlFor="modal-message">How can we help? *</label>
                 <textarea
                   id="modal-message"
                   name="message"
-                  placeholder="Share a brief overview of your goals, timeline, and requirements..."
+                  placeholder="Tell us about your current systems, bottlenecks, and goals..."
                   rows={4}
                   value={formData.message}
                   onChange={handleChange}

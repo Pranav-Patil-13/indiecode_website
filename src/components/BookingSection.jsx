@@ -86,6 +86,9 @@ export default function BookingSection() {
           <h2 className="booking-title reveal-mask">
             Skip the queue. Book directly with our CTO.
           </h2>
+          <p className="booking-subtitle reveal-init reveal-delay-1">
+            Use this 30-minute call to discuss the ₹10,000 30-Day Trial and see how indiecode fits your business.
+          </p>
         </header>
 
         <div className="booking-embed-wrap reveal-init reveal-delay-1">

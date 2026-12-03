@@ -2,71 +2,71 @@ import React from 'react';
 import useScrollReveal from '../hooks/useScrollReveal';
 import {
   LayoutDashboard,
-  Users,
-  ShoppingBag,
   Workflow,
-  Layers,
-  ShieldCheck,
+  Sparkles,
+  Cloud,
+  BarChart3,
   Plug,
-  Smartphone,
-  BarChart3
+  ShieldCheck,
+  LifeBuoy,
+  Compass
 } from 'lucide-react';
 import './Solutions.css';
 
 const solutionsData = [
   {
-    id: 'internal-platforms',
-    title: 'Internal Platforms',
-    description: 'Operational dashboards, ERP tools, and company portals.',
+    id: 'software-engineering',
+    title: 'Software Engineering',
+    description: 'Custom web apps, internal portals, and scalable business platforms.',
     icon: LayoutDashboard
   },
   {
-    id: 'hr-workforce',
-    title: 'HR & Workforce',
-    description: 'Payroll pipelines, attendance sync, and self-service portals.',
-    icon: Users
-  },
-  {
-    id: 'ecommerce',
-    title: 'E-commerce',
-    description: 'Storefronts, checkout engines, and inventory sync.',
-    icon: ShoppingBag
-  },
-  {
-    id: 'automation',
-    title: 'Automation',
-    description: 'Task pipelines, document processing, and triggers.',
+    id: 'business-automation',
+    title: 'Business Automation',
+    description: 'Automated workflows, approvals, and zero-manual-entry ops.',
     icon: Workflow
   },
   {
-    id: 'saas',
-    title: 'SaaS Platforms',
-    description: 'Multitenant apps, billing, and scalable MVPs.',
-    icon: Layers
+    id: 'ai-integration',
+    title: 'AI Integration',
+    description: 'Practical AI copilots, document extraction, and smart routing.',
+    icon: Sparkles
   },
   {
-    id: 'client-portals',
-    title: 'Client Portals',
-    description: 'Branded workspaces, ticket tracking, and signoffs.',
-    icon: ShieldCheck
-  },
-  {
-    id: 'api-integrations',
-    title: 'API Integrations',
-    description: 'Webhooks, ERP/CRM bridges, and data sync.',
-    icon: Plug
-  },
-  {
-    id: 'mobile-apps',
-    title: 'Mobile Apps',
-    description: 'Cross-platform iOS and Android applications.',
-    icon: Smartphone
+    id: 'cloud-infrastructure',
+    title: 'Cloud & Infrastructure',
+    description: 'Architecture setup, deployments, scaling, and cost control.',
+    icon: Cloud
   },
   {
     id: 'data-reporting',
     title: 'Data & Reporting',
-    description: 'Real-time metrics, scheduled reports, and dashboards.',
+    description: 'Real-time executive dashboards, pipelines, and scheduled reports.',
     icon: BarChart3
+  },
+  {
+    id: 'api-integrations',
+    title: 'API & Integrations',
+    description: 'Webhooks, ERP/CRM bridges, and cross-system data sync.',
+    icon: Plug
+  },
+  {
+    id: 'security-maintenance',
+    title: 'Security & Maintenance',
+    description: 'Uptime monitoring, backups, patching, and system reliability.',
+    icon: ShieldCheck
+  },
+  {
+    id: 'technical-support',
+    title: 'Technical Support',
+    description: 'Priority troubleshooting, updates, and ongoing team support.',
+    icon: LifeBuoy
+  },
+  {
+    id: 'technology-consulting',
+    title: 'Technology Consulting',
+    description: 'Architecture reviews, vendor decisions, and CTO-level roadmaps.',
+    icon: Compass
   }
 ];
 

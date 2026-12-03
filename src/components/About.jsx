@@ -10,14 +10,15 @@ import {
 import './About.css';
 
 const PROJECT_TYPES = [
-  { value: 'Web & Mobile Apps', label: 'Custom Web or Mobile Application' },
-  { value: 'Internal Operations Platform', label: 'Internal Operations Platform / Portal' },
-  { value: 'Enterprise SaaS', label: 'Enterprise SaaS Product' },
-  { value: 'Workflow Automation', label: 'Workflow Automation & Integrations' },
-  { value: 'Other Custom Solution', label: 'Other Custom Solution' },
+  { value: '30-Day Technology Trial', label: '30-Day Technology Trial (₹10,000)' },
+  { value: 'Technology Partnership', label: 'Ongoing Technology Partnership (12 Months)' },
+  { value: 'Technical Assessment', label: 'Technical Assessment & Roadmap' },
+  { value: 'Software & Internal Platforms', label: 'Custom Software & Internal Platforms' },
+  { value: 'Business Automation & AI', label: 'Business Automation & AI Integration' },
+  { value: 'Cloud, Support & Consulting', label: 'Cloud, Security & Technical Support' },
 ];
 
-export default function About() {
+export default function About({ inquiryIntent }) {
   const [sectionRef, isRevealed] = useScrollReveal({ threshold: 0.12 });
   const [formData, setFormData] = useState({
     name: '',
@@ -32,6 +33,12 @@ export default function About() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState('idle');
   const [errorMessage, setErrorMessage] = useState('');
+
+  useEffect(() => {
+    if (inquiryIntent?.type) {
+      setFormData((prev) => ({ ...prev, projectType: inquiryIntent.type }));
+    }
+  }, [inquiryIntent]);
 
   useEffect(() => {
     const handleClickOutside = (e) => {
@@ -176,13 +183,13 @@ export default function About() {
                   aria-expanded={isTypeOpen}
                 >
                   <span>
-                    {PROJECT_TYPES.find((t) => t.value === formData.projectType)?.label || 'What are you looking to build?'}
+                    {PROJECT_TYPES.find((t) => t.value === formData.projectType)?.label || 'What kind of support are you looking for?'}
                   </span>
                   <ChevronDown size={16} className="contact-select-chevron" />
                 </button>
 
                 {isTypeOpen && (
-                  <ul className="contact-select-menu" role="listbox" aria-label="What are you looking to build?">
+                  <ul className="contact-select-menu" role="listbox" aria-label="What kind of support are you looking for?">
                     {PROJECT_TYPES.map((option) => (
                       <li key={option.value} role="option" aria-selected={formData.projectType === option.value}>
                         <button
@@ -206,7 +213,7 @@ export default function About() {
               <div className="contact-input-field textarea-field">
                 <textarea
                   name="message"
-                  placeholder="Tell us about your project..."
+                  placeholder="Tell us about your business, current systems, and where tech is slowing you down..."
                   rows={6}
                   value={formData.message}
                   onChange={handleChange}
@@ -235,7 +242,7 @@ export default function About() {
               disabled={isSubmitting}
             >
               <span>
-                {isSubmitting ? 'Sending...' : submitStatus === 'success' ? 'Inquiry Sent!' : 'Submit Inquiry'}
+                {isSubmitting ? 'Sending...' : submitStatus === 'success' ? 'Request Sent!' : 'Request Assessment'}
               </span>
               {isSubmitting ? (
                 <Loader2 size={15} className="contact-btn-spinner" />

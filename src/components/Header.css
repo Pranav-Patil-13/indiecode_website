@@ -140,6 +140,20 @@
   color: #64748B;
 }
 
+.nav-partner-title {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 400;
+  font-style: italic;
+  color: #334155;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  padding-left: 0.8rem;
+  border-left: 2px solid #1D4ED8;
+  user-select: none;
+}
+
 .nav-products-dot {
   width: 4px;
   height: 4px;

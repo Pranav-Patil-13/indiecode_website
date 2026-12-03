@@ -114,14 +114,14 @@ export default function BlogList({ onNavigate }) {
     setMetaTag(
       'name',
       'description',
-      'In-depth technical guides, software architecture insights, UI/UX engineering principles, and enterprise modernization case studies by indiecode Software Solutions.'
+      'In-depth technical guides, systems architecture, business automation, and technology strategy playbooks by indiecode technologies.'
     );
     setMetaTag(
       'name',
       'keywords',
-      'custom software blog, software development insights, web application architecture, enterprise ERP case studies, UI UX principles, mobile vs web apps, indiecode tech blog'
+      'technology partner blog, business automation insights, software architecture, enterprise ERP case studies, AI integration, cloud infrastructure, indiecode tech blog'
     );
-    setMetaTag('name', 'author', 'indiecode Software Solutions');
+    setMetaTag('name', 'author', 'indiecode technologies');
     setLinkTag('canonical', 'https://indiecode.in/blog');
 
     // OpenGraph Tags
@@ -388,7 +388,7 @@ export default function BlogList({ onNavigate }) {
             <span className="blog-newsletter-eyebrow">ENGINEERING DIGEST</span>
             <h3 className="blog-newsletter-title">Receive our software blueprints &amp; architecture playbooks</h3>
             <p className="blog-newsletter-desc">
-              Bi-weekly deep dives into custom software engineering, scalable cloud infrastructure, and AI automation. No spam, ever.
+              Bi-weekly deep dives into engineering, business automation, scalable cloud infrastructure, and practical AI. No spam, ever.
             </p>
           </div>
           <form onSubmit={handleNewsletterSubmit} className="blog-newsletter-form">

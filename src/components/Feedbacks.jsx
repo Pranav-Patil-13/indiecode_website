@@ -21,26 +21,26 @@ const initialEntries = [
     id: 'note-3',
     author: 'Karan Sharma',
     date: 'Nov 14',
-    text: 'Do you guys take up smaller 3–4 week MVP builds, or only full enterprise systems?',
+    text: 'Do you guys work on ongoing partnerships for automation and tech support, or only new software builds?',
     reply: {
       author: 'Pranav · indiecode',
-      text: 'Both—most of our longer engagements actually started as a focused 3–4 week MVP.'
+      text: 'Both—most partners start with a technical assessment and stay on an ongoing engineering & support retainer.'
     }
   },
   {
     id: 'note-4',
     author: 'Ananya Deshmukh',
     date: 'Nov 8',
-    text: 'Having a live staging link every Friday saved us so much back-and-forth compared to agencies we worked with earlier.'
+    text: 'Having one team handle our internal portals, cloud uptime, and weekly automations saved us from hiring three separate roles.'
   },
   {
     id: 'note-5',
     author: 'Aditya Nair',
     date: 'Oct 29',
-    text: 'Roughly how soon can your team start after the strategy call?',
+    text: 'Roughly how soon can your team start after the assessment call?',
     reply: {
       author: 'Pranav · indiecode',
-      text: 'Usually within 5–7 days once we align on scope and milestones.'
+      text: 'Usually within 5–7 days once we align on your roadmap and monthly capacity.'
     }
   }
 ];

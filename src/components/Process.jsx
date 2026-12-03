@@ -5,27 +5,27 @@ import './Process.css';
 const processPhases = [
   {
     number: '01',
-    title: 'Discovery & Scoping',
-    summary: 'We align on your business goals, operational bottlenecks, and launch priorities before writing a single line of code.',
-    outcome: 'Written scope & fixed milestone plan'
+    title: 'Technology Assessment',
+    summary: 'We audit your current tools, operational bottlenecks, and manual workflows before recommending a roadmap or partnership tier.',
+    outcome: 'Written tech audit & priority roadmap'
   },
   {
     number: '02',
-    title: 'Architecture & Design',
-    summary: 'Every screen, user flow, and system boundary is mapped into clickable prototypes so nothing is left to guesswork.',
-    outcome: 'Approved UI spec & system blueprint'
+    title: 'First-Month Execution & Audit',
+    summary: 'During your 30-day trial, we deliver 1–2 quick improvements, open sandbox access to our tools, and assess your business complexity fairly.',
+    outcome: 'Live quick wins, complexity audit & roadmap'
   },
   {
     number: '03',
-    title: 'Iterative Engineering',
-    summary: 'Our engineers build in focused weekly sprints, sharing live staging links every week for direct hands-on review.',
-    outcome: 'Weekly working builds & direct feedback'
+    title: 'Continuous Shipping & Automation',
+    summary: 'Our engineers build, automate, and ship improvements in focused weekly sprints—giving your team live staging access every week.',
+    outcome: 'Weekly releases & measurable ops impact'
   },
   {
     number: '04',
-    title: 'Verification & Handover',
-    summary: 'Your team tests every workflow in staging before a smooth production launch, with full code and cloud ownership transferred.',
-    outcome: 'Production launch, docs & 100% IP ownership'
+    title: 'Ongoing Operations & CTO Reviews',
+    summary: 'We monitor uptime, handle priority technical support, and run periodic strategy reviews as your business scales—with full code and cloud ownership.',
+    outcome: 'Proactive maintenance & 100% IP ownership'
   }
 ];
 

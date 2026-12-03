@@ -201,9 +201,9 @@ export default function CaseStudy({ slug, onOpenContact, onNavigate }) {
 
             <div className="case-cta-banner">
               <div>
-                <h2 className="case-cta-title">Need something similar for your team?</h2>
+                <h2 className="case-cta-title">Need a dedicated technology partner for your team?</h2>
                 <p className="case-cta-desc">
-                  Tell us what you&apos;re building and we&apos;ll map out a clear plan.
+                  Book a technical assessment and we&apos;ll map out a clear roadmap for your business.
                 </p>
               </div>
               <button
@@ -211,7 +211,7 @@ export default function CaseStudy({ slug, onOpenContact, onNavigate }) {
                 className="case-cta-btn"
                 onClick={onOpenContact}
               >
-                <span>Start a Project</span>
+                <span>Book a Tech Assessment</span>
                 <ArrowUpRight size={15} />
               </button>
             </div>

@@ -28,7 +28,7 @@ const BASE_POSTS = [
     image: '/assets/blog/software_plan.jpg',
     author: {
       name: 'Pranav Patil',
-      role: 'Founder & Technical Architect',
+      role: 'Founder & CTO',
       avatar: '/assets/founder.png'
     },
     metaTitle: 'How to Plan Your Custom Software Project (The Right Way) | indiecode',
@@ -200,7 +200,7 @@ export type CreateOrderPayload = z.infer<typeof createOrderContract>;`
     image: '/assets/blog/design_studio.jpg',
     author: {
       name: 'Pranav Patil',
-      role: 'Founder & Technical Architect',
+      role: 'Founder & CTO',
       avatar: '/assets/founder.png'
     },
     metaTitle: "10 UI/UX Principles for High-Velocity Business Software | indiecode",
@@ -329,7 +329,7 @@ export type CreateOrderPayload = z.infer<typeof createOrderContract>;`
     image: '/assets/blog/erp_architecture.jpg',
     author: {
       name: 'Pranav Patil',
-      role: 'Founder & Technical Architect',
+      role: 'Founder & CTO',
       avatar: '/assets/founder.png'
     },
     metaTitle: "Case Study: From Manual Spreadsheets to Custom ERP | indiecode",
@@ -419,7 +419,7 @@ $$ LANGUAGE plpgsql;`
     image: '/assets/blog/ai_automation_agents.jpg',
     author: {
       name: 'Pranav Patil',
-      role: 'Founder & Technical Architect',
+      role: 'Founder & CTO',
       avatar: '/assets/founder.png'
     },
     metaTitle: 'Building Autonomous AI Agents & Enterprise Workflow Automation | indiecode',
@@ -519,7 +519,7 @@ async def execute_agent_action(raw_tool_call: dict) -> dict:
     image: '/assets/blog/modular_architecture.jpg',
     author: {
       name: 'Pranav Patil',
-      role: 'Founder & Technical Architect',
+      role: 'Founder & CTO',
       avatar: '/assets/founder.png'
     },
     metaTitle: 'Microservices vs Modular Monolith: Architecture for Scale | indiecode',
@@ -621,7 +621,7 @@ export class DomainEventBus {
     image: '/assets/blog/cloud_devops_infra.jpg',
     author: {
       name: 'Pranav Patil',
-      role: 'Founder & Technical Architect',
+      role: 'Founder & CTO',
       avatar: '/assets/founder.png'
     },
     metaTitle: 'Cloud Infrastructure & DevOps: Cut Cloud Spend by 60% | indiecode',
@@ -718,7 +718,7 @@ resource "aws_appautoscaling_policy" "cpu_policy" {
     image: '/assets/blog/design_system_tokens.jpg',
     author: {
       name: 'Pranav Patil',
-      role: 'Founder & Technical Architect',
+      role: 'Founder & CTO',
       avatar: '/assets/founder.png'
     },
     metaTitle: 'Enterprise Design Systems: Accelerate UI Delivery by 4x | indiecode',
@@ -812,7 +812,7 @@ resource "aws_appautoscaling_policy" "cpu_policy" {
     image: '/assets/blog/saas_security_vault.jpg',
     author: {
       name: 'Pranav Patil',
-      role: 'Founder & Technical Architect',
+      role: 'Founder & CTO',
       avatar: '/assets/founder.png'
     },
     metaTitle: 'SOC2 & GDPR Compliant SaaS Security Architecture | indiecode',

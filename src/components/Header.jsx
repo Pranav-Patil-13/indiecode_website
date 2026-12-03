@@ -1,17 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { ArrowUpRight, Menu, X } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import './Header.css';
-
-const productsList = [
-  {
-    name: 'Indiecode HRMS',
-    href: 'https://hrms.indiecode.in'
-  },
-  {
-    name: 'Indiecode CRM',
-    href: 'https://crm.indiecode.in'
-  }
-];
 
 export default function Header({ onNavigate }) {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -47,26 +36,12 @@ export default function Header({ onNavigate }) {
           <span className="brand-title">indiecode technologies</span>
         </a>
 
-        {/* Clean Products Showcase (Right-Aligned) */}
-        <nav className="desktop-nav" aria-label="In-house Products">
+        {/* Clean Positioning Label (Right-Aligned) */}
+        <nav className="desktop-nav" aria-label="Positioning">
           <ul className="nav-menu">
-            <li className="nav-item nav-products-item">
-              <span className="nav-products-label">Products</span>
-              <span className="nav-products-dot" aria-hidden="true" />
+            <li className="nav-item">
+              <span className="nav-partner-title">Technology Partner</span>
             </li>
-            {productsList.map((prod) => (
-              <li key={prod.name} className="nav-item">
-                <a
-                  href={prod.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="nav-link nav-product-link"
-                >
-                  <span>{prod.name}</span>
-                  <ArrowUpRight size={14} className="nav-product-arrow" />
-                </a>
-              </li>
-            ))}
           </ul>
         </nav>
 
@@ -86,20 +61,9 @@ export default function Header({ onNavigate }) {
       {/* Mobile Menu Drawer */}
       <div className={`mobile-nav-drawer ${isMobileMenuOpen ? 'open' : ''}`}>
         <ul className="mobile-nav-links">
-          {productsList.map((prod) => (
-            <li key={prod.name}>
-              <a
-                href={prod.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mobile-nav-link mobile-product-link"
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
-                <span>{prod.name}</span>
-                <ArrowUpRight size={15} />
-              </a>
-            </li>
-          ))}
+          <li>
+            <span className="nav-partner-title">Technology Partner</span>
+          </li>
         </ul>
       </div>
     </header>

@@ -22,7 +22,7 @@ export const COMMENTS_BY_SLUG = {
         {
           id: 'rep-plan-1',
           author: 'Pranav Patil',
-          role: 'Founder & Technical Architect',
+          role: 'Founder & CTO',
           isAuthor: true,
           avatar: '/assets/founder.png',
           date: '1 hour ago',
@@ -64,7 +64,7 @@ export const COMMENTS_BY_SLUG = {
         {
           id: 'rep-plan-3',
           author: 'Pranav Patil',
-          role: 'Founder & Technical Architect',
+          role: 'Founder & CTO',
           isAuthor: true,
           avatar: '/assets/founder.png',
           date: '18 hours ago',
@@ -94,7 +94,7 @@ export const COMMENTS_BY_SLUG = {
         {
           id: 'rep-plan-5',
           author: 'Pranav Patil',
-          role: 'Founder & Technical Architect',
+          role: 'Founder & CTO',
           isAuthor: true,
           avatar: '/assets/founder.png',
           date: '1 day ago',
@@ -124,7 +124,7 @@ export const COMMENTS_BY_SLUG = {
         {
           id: 'rep-plan-7',
           author: 'Pranav Patil',
-          role: 'Founder & Technical Architect',
+          role: 'Founder & CTO',
           isAuthor: true,
           avatar: '/assets/founder.png',
           date: '2 days ago',
@@ -221,7 +221,7 @@ export const COMMENTS_BY_SLUG = {
         {
           id: 'rep-web-2',
           author: 'Pranav Patil',
-          role: 'Founder & Technical Architect',
+          role: 'Founder & CTO',
           isAuthor: true,
           avatar: '/assets/founder.png',
           date: '2 hours ago',
@@ -260,7 +260,7 @@ export const COMMENTS_BY_SLUG = {
         {
           id: 'rep-web-5',
           author: 'Pranav Patil',
-          role: 'Founder & Technical Architect',
+          role: 'Founder & CTO',
           isAuthor: true,
           avatar: '/assets/founder.png',
           date: '2 days ago',
@@ -305,7 +305,7 @@ export const COMMENTS_BY_SLUG = {
         {
           id: 'rep-ux-1',
           author: 'Pranav Patil',
-          role: 'Founder & Technical Architect',
+          role: 'Founder & CTO',
           isAuthor: true,
           avatar: '/assets/founder.png',
           date: '1 hour ago',
@@ -410,7 +410,7 @@ export const COMMENTS_BY_SLUG = {
         {
           id: 'rep-mobile-2',
           author: 'Pranav Patil',
-          role: 'Founder & Technical Architect',
+          role: 'Founder & CTO',
           isAuthor: true,
           avatar: '/assets/founder.png',
           date: '2 hours ago',
@@ -485,7 +485,7 @@ export const COMMENTS_BY_SLUG = {
         {
           id: 'rep-erp-2',
           author: 'Pranav Patil',
-          role: 'Founder & Technical Architect',
+          role: 'Founder & CTO',
           isAuthor: true,
           avatar: '/assets/founder.png',
           date: '3 hours ago',
@@ -538,7 +538,7 @@ export const COMMENTS_BY_SLUG = {
         {
           id: 'rep-ai-1',
           author: 'Pranav Patil',
-          role: 'Founder & Technical Architect',
+          role: 'Founder & CTO',
           isAuthor: true,
           avatar: '/assets/founder.png',
           date: '35 mins ago',
@@ -570,7 +570,7 @@ export const COMMENTS_BY_SLUG = {
         {
           id: 'rep-mono-1',
           author: 'Pranav Patil',
-          role: 'Founder & Technical Architect',
+          role: 'Founder & CTO',
           isAuthor: true,
           avatar: '/assets/founder.png',
           date: '1 hour ago',
@@ -615,7 +615,7 @@ export const COMMENTS_BY_SLUG = {
         {
           id: 'rep-sec-1',
           author: 'Pranav Patil',
-          role: 'Founder & Technical Architect',
+          role: 'Founder & CTO',
           isAuthor: true,
           avatar: '/assets/founder.png',
           date: '1 hour ago',

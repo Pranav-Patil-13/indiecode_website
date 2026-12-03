@@ -26,7 +26,7 @@ const FAQ_ITEMS = [
   },
 ];
 
-export default function PartnerFAQ({ onOpenContact }) {
+export default function PartnerFAQ({ onOpenTrial }) {
   const [sectionRef, isRevealed] = useScrollReveal({ threshold: 0.08 });
   const [openIdx, setOpenIdx] = useState(0);
 
@@ -53,7 +53,7 @@ export default function PartnerFAQ({ onOpenContact }) {
             <button
               type="button"
               className="faq-cta-link reveal-init reveal-delay-2"
-              onClick={() => onOpenContact('30-Day Technology Trial')}
+              onClick={onOpenTrial}
             >
               <span>Inquire about the 30-Day Trial</span>
               <ArrowUpRight size={15} />

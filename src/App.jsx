@@ -14,6 +14,7 @@ import OurWork from './components/OurWork';
 import BookingSection from './components/BookingSection';
 import Feedbacks from './components/Feedbacks';
 import Footer from './components/Footer';
+import { TrialModal, FloatingTrialCta } from './components/TrialModal';
 import PrivacyPolicy from './pages/PrivacyPolicy';
 import Terms from './pages/Terms';
 import BlogList from './pages/BlogList';
@@ -25,6 +26,7 @@ export default function App() {
     return window.location.pathname.toLowerCase();
   });
   const [inquiryIntent, setInquiryIntent] = useState({ type: '', nonce: 0 });
+  const [isTrialModalOpen, setIsTrialModalOpen] = useState(false);
 
   useEffect(() => {
     const handleLocationChange = () => {
@@ -141,15 +143,20 @@ export default function App() {
             <About inquiryIntent={inquiryIntent} />
           </aside>
         </div>
-        <PartnershipModel onOpenContact={handleOpenContact} />
+        <PartnershipModel onOpenTrial={() => setIsTrialModalOpen(true)} />
         <ProductEcosystem />
         <ScopeMatrix />
-        <PartnerFAQ onOpenContact={handleOpenContact} />
+        <PartnerFAQ onOpenTrial={() => setIsTrialModalOpen(true)} />
         <OurWork onNavigate={navigate} />
         <BookingSection />
         <Feedbacks />
       </main>
       <Footer onNavigate={navigate} />
+      <FloatingTrialCta onOpenTrial={() => setIsTrialModalOpen(true)} />
+      <TrialModal
+        isOpen={isTrialModalOpen}
+        onClose={() => setIsTrialModalOpen(false)}
+      />
     </div>
   );
 }

@@ -77,7 +77,7 @@ const ANNUAL_ITEMS = [
   'Dedicated support under clear SLAs alongside periodic CTO strategy reviews',
 ];
 
-export default function PartnershipModel({ onOpenContact }) {
+export default function PartnershipModel({ onOpenTrial }) {
   const [sectionRef, isRevealed] = useScrollReveal({ threshold: 0.08 });
   const [isPlanOpen, setIsPlanOpen] = useState(false);
 
@@ -97,7 +97,7 @@ export default function PartnershipModel({ onOpenContact }) {
 
   const handleStartTrialFromModal = () => {
     setIsPlanOpen(false);
-    onOpenContact('30-Day Technology Trial');
+    onOpenTrial();
   };
 
   return (
@@ -182,7 +182,7 @@ export default function PartnershipModel({ onOpenContact }) {
             <button
               type="button"
               className="partnership-btn partnership-btn--accent partnership-u-cta"
-              onClick={() => onOpenContact('30-Day Technology Trial')}
+              onClick={onOpenTrial}
             >
               <span>Start 30-Day Trial</span>
               <ArrowUpRight size={15} />

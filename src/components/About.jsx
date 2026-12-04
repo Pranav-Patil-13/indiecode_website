@@ -1,22 +1,19 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import useScrollReveal from '../hooks/useScrollReveal';
 import {
   ArrowUpRight,
-  ChevronDown,
   Loader2,
   CheckCircle2,
-  AlertCircle
+  AlertCircle,
+  MessageCircle
 } from 'lucide-react';
 import './About.css';
 
-const PROJECT_TYPES = [
-  { value: '30-Day Technology Trial', label: '30-Day Technology Trial (₹10,000)' },
-  { value: 'Technology Partnership', label: 'Ongoing Technology Partnership (12 Months)' },
-  { value: 'Technical Assessment', label: 'Technical Assessment & Roadmap' },
-  { value: 'Software & Internal Platforms', label: 'Custom Software & Internal Platforms' },
-  { value: 'Business Automation & AI', label: 'Business Automation & AI Integration' },
-  { value: 'Cloud, Support & Consulting', label: 'Cloud, Security & Technical Support' },
-];
+const DEFAULT_PROJECT_TYPE = 'Technology Partnership';
+
+const WHATSAPP_URL = `https://wa.me/919156367501?text=${encodeURIComponent(
+  "Hi, I'd like to know more about technology partnership"
+)}`;
 
 export default function About({ inquiryIntent }) {
   const [sectionRef, isRevealed] = useScrollReveal({ threshold: 0.12 });
@@ -25,11 +22,9 @@ export default function About({ inquiryIntent }) {
     company: '',
     email: '',
     phone: '',
-    projectType: '',
+    projectType: DEFAULT_PROJECT_TYPE,
     message: '',
   });
-  const [isTypeOpen, setIsTypeOpen] = useState(false);
-  const typeDropdownRef = useRef(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState('idle');
   const [errorMessage, setErrorMessage] = useState('');
@@ -39,23 +34,6 @@ export default function About({ inquiryIntent }) {
       setFormData((prev) => ({ ...prev, projectType: inquiryIntent.type }));
     }
   }, [inquiryIntent]);
-
-  useEffect(() => {
-    const handleClickOutside = (e) => {
-      if (typeDropdownRef.current && !typeDropdownRef.current.contains(e.target)) {
-        setIsTypeOpen(false);
-      }
-    };
-    const handleEsc = (e) => {
-      if (e.key === 'Escape') setIsTypeOpen(false);
-    };
-    document.addEventListener('mousedown', handleClickOutside);
-    window.addEventListener('keydown', handleEsc);
-    return () => {
-      document.removeEventListener('mousedown', handleClickOutside);
-      window.removeEventListener('keydown', handleEsc);
-    };
-  }, []);
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -101,7 +79,7 @@ export default function About({ inquiryIntent }) {
         company: '',
         email: '',
         phone: '',
-        projectType: '',
+        projectType: DEFAULT_PROJECT_TYPE,
         message: '',
       });
 
@@ -174,42 +152,6 @@ export default function About({ inquiryIntent }) {
             </div>
 
             <div className="contact-form-row full-width">
-              <div className="contact-custom-select" ref={typeDropdownRef}>
-                <button
-                  type="button"
-                  className={`contact-select-trigger ${formData.projectType ? 'has-value' : ''} ${isTypeOpen ? 'is-open' : ''}`}
-                  onClick={() => setIsTypeOpen((prev) => !prev)}
-                  aria-haspopup="listbox"
-                  aria-expanded={isTypeOpen}
-                >
-                  <span>
-                    {PROJECT_TYPES.find((t) => t.value === formData.projectType)?.label || 'What kind of support are you looking for?'}
-                  </span>
-                  <ChevronDown size={16} className="contact-select-chevron" />
-                </button>
-
-                {isTypeOpen && (
-                  <ul className="contact-select-menu" role="listbox" aria-label="What kind of support are you looking for?">
-                    {PROJECT_TYPES.map((option) => (
-                      <li key={option.value} role="option" aria-selected={formData.projectType === option.value}>
-                        <button
-                          type="button"
-                          className={`contact-select-option ${formData.projectType === option.value ? 'is-selected' : ''}`}
-                          onClick={() => {
-                            setFormData((prev) => ({ ...prev, projectType: option.value }));
-                            setIsTypeOpen(false);
-                          }}
-                        >
-                          {option.label}
-                        </button>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
-            </div>
-
-            <div className="contact-form-row full-width">
               <div className="contact-input-field textarea-field">
                 <textarea
                   name="message"
@@ -251,6 +193,21 @@ export default function About({ inquiryIntent }) {
               )}
             </button>
           </form>
+
+          <div className="contact-whatsapp-divider" aria-hidden="true">
+            <span>or</span>
+          </div>
+
+          <a
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="contact-whatsapp-btn"
+          >
+            <MessageCircle size={16} className="contact-whatsapp-icon" aria-hidden="true" />
+            <span>Chat on WhatsApp</span>
+            <ArrowUpRight size={14} className="contact-whatsapp-arrow" aria-hidden="true" />
+          </a>
         </div>
       </div>
     </section>

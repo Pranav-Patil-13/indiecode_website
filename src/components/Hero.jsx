@@ -25,6 +25,9 @@ export default function Hero({ onOpenContact }) {
 
           {/* Dual Action CTAs */}
           <div className="hero-cta-group">
+            <a href="#solutions" className="hero-btn-secondary">
+              Explore Capabilities
+            </a>
             <button 
               type="button" 
               className="hero-btn-primary" 
@@ -34,9 +37,6 @@ export default function Hero({ onOpenContact }) {
               <span>Book a Tech Assessment</span>
               <span className="hero-btn-arrow">→</span>
             </button>
-            <a href="#solutions" className="hero-btn-secondary">
-              Explore Capabilities
-            </a>
           </div>
         </div>
       </div>
